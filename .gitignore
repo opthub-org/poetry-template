@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.eggs
+.DS_Store
+.env
+
+# 型解析・リンタのキャッシュ
+.mypy_cache/
+.ruff_cache/
+
+# 仮想環境
+.venv/
